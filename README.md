@@ -45,8 +45,4 @@ The purpose of this repository is to document my SQL learning progress and build
 - Applying window functions
 - Solving SQL practice tasks
 
-## Author
 
-**Your Name**
-
-Aspiring Data Analyst | SQL Learner | Data Analytics Portfolio
